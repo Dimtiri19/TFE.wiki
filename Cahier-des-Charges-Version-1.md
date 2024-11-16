@@ -88,7 +88,7 @@ En complément, le projet inclut la conceptualisation des serveurs physiques né
 1. Établir des critères d’évaluation : coûts, performances, compatibilité, support technique.  
 2. Sélectionner les solutions les plus adaptées.  
 
-#### **Phase 3: Dimensionnement et Installation Matérielle**
+#### **Phase 3 : Dimensionnement et Installation Matérielle**
 1. Dimensionner les serveurs en fonction des charges actuelles et futures :
    - Besoins en CPU, RAM et stockage.
    - Évaluations des configurations RAID pour le stockage.
