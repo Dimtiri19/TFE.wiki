@@ -135,15 +135,3 @@ Ce projet s’inscrit dans le cadre d’un travail de fin d’études (TFE) et r
 
 ### 9. **Conclusion**  
 Ce projet constitue une opportunité pour l’entreprise de réduire ses coûts tout en modernisant son infrastructure de virtualisation. Il représente également un challenge formateur dans le cadre de votre TFE, intégrant des compétences techniques, méthodologiques et organisationnelles.  
-
-**Signatures :**  
-
-**Pour l’entreprise :**  
-Nom : ________________________  
-Date : _______________________  
-Signature : __________________  
-
-**Pour le TFE :**  
-Nom : ________________________  
-Date : _______________________  
-Signature : __________________  
