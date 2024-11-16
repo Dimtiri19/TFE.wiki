@@ -2,7 +2,7 @@
 ### Cahier des Charges : Migration vers une Solution Alternative à VMware  
 
 **Contexte :**  
-Ce projet s’inscrit dans le cadre d’un travail de fin d’études (TFE) et répond à la demande d’une entreprise de télécommunications, confrontée à des coûts jugés prohibitifs pour maintenir sa virtualisation sous VMware. L’objectif est de concevoir, tester, et déployer une solution alternative qui soit plus économique, stable, et offrant un support technique pour garantir la pérennité et l’exploitation future de l’infrastructure.  
+Ce projet s’inscrit dans le cadre d’un travail de fin d’études (TFE) et répond à la demande de l’ entreprise BTv, confrontée à des coûts jugés trop élevé pour maintenir l’utilisation des licences VMware. L’objectif est de concevoir, tester, et déployer une solution alternative qui soit plus économique, stable, et offrant si possible un support technique pour garantir la pérennité et l’exploitation future de l’infrastructure.
 
 ---
 
@@ -10,7 +10,7 @@ Ce projet s’inscrit dans le cadre d’un travail de fin d’études (TFE) et r
 - **Réduction des coûts :** Identifier une technologie de virtualisation moins coûteuse que VMware, tout en répondant aux besoins de l’entreprise.  
 - **Stabilité et performances :** Choisir une solution fiable et performante pour un environnement de production critique.  
 - **Documentation et transfert de connaissances :** Rédiger un **wiki complet** incluant toutes les configurations, procédures, et bonnes pratiques pour que les équipes internes puissent administrer et maintenir l’infrastructure.  
-- **Formation des équipes :** Fournir une introduction aux concepts et outils de la nouvelle solution, assurant une transition fluide.  
+
 
 ---
 
@@ -23,7 +23,7 @@ Ce projet s’inscrit dans le cadre d’un travail de fin d’études (TFE) et r
 
 2. **Étude des solutions alternatives :**  
    - Analyse comparative des technologies open source et propriétaires (Proxmox, KVM, OpenStack, Hyper-V, Citrix XenServer, etc.).  
-   - Prise en compte des coûts de licences, de maintenance et de formation.  
+   - Prise en compte des coûts de licences, de maintenance.  
    - Évaluation de la disponibilité d’un support technique ou communautaire.  
 
 3. **Test des solutions présélectionnées :**  
@@ -48,8 +48,7 @@ Ce projet s’inscrit dans le cadre d’un travail de fin d’études (TFE) et r
 #### 2.2. **Contraintes :**  
 - **Aucun recours au cloud public.** L’intégralité de l’infrastructure reste hébergée sur site.  
 - **Disponibilité continue :** Réduire au minimum les interruptions des services critiques pendant la migration.  
-- **Budget limité :** Maximiser l’utilisation des équipements existants pour limiter les investissements.  
-- **Formation :** Préparer les équipes internes à gérer l’environnement après le projet.  
+- **Budget limité :** Maximiser l’utilisation des équipements existants pour limiter les investissements.   
 
 ---
 
@@ -102,36 +101,17 @@ Ce projet s’inscrit dans le cadre d’un travail de fin d’études (TFE) et r
 
 ---
 
-### 6. **Planification Prévisionnelle**  
-
-| **Phase**                  | **Durée estimée**  | **Dates prévues**        |  
-|----------------------------|-------------------|--------------------------|  
-| Phase 1 : Analyse          | 2 semaines        | [Début – Fin]            |  
-| Phase 2 : Étude            | 3 semaines        | [Début – Fin]            |  
-| Phase 3 : Test             | 4 semaines        | [Début – Fin]            |  
-| Phase 4 : Migration        | 6 semaines        | [Début – Fin]            |  
-| Phase 5 : Documentation    | 2 semaines        | [Début – Fin]            |  
-
----
-
-### 7. **Ressources Nécessaires**  
+### 6. **Ressources Nécessaires**  
 
 #### **Ressources Techniques :**  
 - Serveurs physiques existants et matériel complémentaire si requis.  
 - Accès aux licences d’essai ou gratuites pour les solutions en cours d’évaluation.  
 
 #### **Ressources Humaines :**  
-- Votre implication à temps plein en tant que porteur du TFE.  
+- Mon implication à temps plein en tant que porteur du TFE.  
 - Collaboration avec les équipes internes (administrateurs système/réseau).  
 
 ---
 
-### 8. **Encadrement du Projet (TFE)**  
-- **Encadrant académique :** [Nom et coordonnées].  
-- **Superviseur en entreprise :** [Nom et coordonnées].  
-- **Évaluations intermédiaires :** Points de contrôle réguliers pour valider les avancées et lever les éventuels blocages.  
-
----
-
-### 9. **Conclusion**  
-Ce projet constitue une opportunité pour l’entreprise de réduire ses coûts tout en modernisant son infrastructure de virtualisation. Il représente également un challenge formateur dans le cadre de votre TFE, intégrant des compétences techniques, méthodologiques et organisationnelles.  
+### 7. **Conclusion**  
+Ce projet constitue une opportunité pour l’entreprise de réduire ses coûts devenu trop exorbitant et est également une opportunité unique pour moi, sachant que je n'aurais potentiellement plus l'occasion de travailler seul sur un projet d'une tel importance et envergure. Ce challenge me permettra d'obtenir de nouvelles compétences techniques, méthodologiques et organisationnelles.  
