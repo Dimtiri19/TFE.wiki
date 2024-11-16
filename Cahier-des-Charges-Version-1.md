@@ -65,7 +65,7 @@ En complément, le projet inclut la conceptualisation des serveurs physiques né
 1. **Rapport d’analyse de l’existant et des besoins.**  
 2. **Comparatif des solutions alternatives,** avec recommandations basées sur les critères de coût, stabilité, performances, et support.  
 3. **Rapport de tests de validation** sur la plateforme pilote.
-4. **Plan détaillé du dimensionnement matériel et du choix des serveurs.  
+4. **Plan détaillé du dimensionnement matériel et du choix des serveurs.**  
 5. **Environnement de production configuré** avec la nouvelle solution de virtualisation.  
 6. **Machines virtuelles migrées** et validées dans la nouvelle infrastructure.  
 7. **Wiki technique complet** :  
